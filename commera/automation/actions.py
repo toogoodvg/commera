@@ -13,7 +13,7 @@ from frappe.automation_engine.actions.base import (
 	AutomationParamError,
 	#has_role_permission,
 	render_context,
-	get_template,
+	#render_template,
 	render_value,
 )
 from frappe.translate import print_language
