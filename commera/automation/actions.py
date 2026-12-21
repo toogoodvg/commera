@@ -11,7 +11,7 @@ from frappe import _
 from frappe.automation_engine.actions.base import (
 	AutomationAction,
 	AutomationParamError,
-	has_role_permission,
+	#has_role_permission,
 	render_context,
 	render_flow_template,
 	render_value,
